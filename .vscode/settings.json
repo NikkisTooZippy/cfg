@@ -1,0 +1,7 @@
+{
+  "files.exclude": {
+    "*.cfg": true,
+    "*.vcfg": true,
+    "!autoexec.cfg": true
+  }
+}
